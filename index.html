@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vernova AI</title>
+    <meta name="google-site-verification" content="3gnVadmgHnvOreo3VBoxoOOF67sfQ2eDGJG58mPUT9M" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="vernova.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="shortcut icon" href="logo.png" type="image/x-icon">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+
+<body class="bg-black text-white overflow-x-hidden">
+
+    <div id="loader" class="fixed top-0 left-0 w-full h-full z-50 overflow-hidden bg-black">
+        <div id="gibberish" class="gibberish-container font-mono tracking-widest px-4 text-gray-500"></div>
+
+        <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full text-center space-y-2 z-10 px-4">
+            <h2 class="loader-text text-lg sm:text-xl md:text-2xl font-light tracking-wider opacity-0 translate-y-0 text-gray-300">
+                Listed on <span class="google-text sm:inline font-semibold text-white">Google for Startups</span>
+            </h2>
+            <h2 class="loader-text text-lg sm:text-xl md:text-2xl font-light tracking-widest opacity-0 translate-y-0 text-gray-300">
+                Co-powered by <span class="nvidia-text font-semibold text-[#76B900]">NVIDIA</span>
+            </h2>
+        </div>
+    </div>
+
+    <canvas id="starCanvas" class="absolute top-0 left-0 w-full h-full z-0"></canvas>
+
+    <div class="relative z-10 flex flex-col items-center justify-center min-h-screen w-full max-w-7xl mx-auto p-4 select-none py-20">
+
+        <!-- <div id="circleContainer" class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 flex items-center justify-center pointer-events-none -z-10
+                    w-[85vw] h-[85vw] max-w-[500px] max-h-[500px]
+                    md:w-[650px] md:h-[650px] md:max-w-none md:max-h-none opacity-50">
+            <svg class="w-full h-full" viewBox="0 0 200 200">
+                <circle id="bgCircle" cx="100" cy="100" r="90" class="circle-ring stroke-gray-700" stroke-width="0.5" fill="none" stroke-dasharray="600"
+                    stroke-dashoffset="600" />
+            </svg>
+        </div> -->
+
+        <h1 class="vernova-container text-center flex flex-nowrap justify-center text-[13vw] md:text-9xl font-bold tracking-tighter">
+            <span class="metallic-letter">V</span>
+            <span class="metallic-letter">e</span>
+            <span class="metallic-letter">r</span>
+            <span class="metallic-letter">n</span>
+            <span class="metallic-letter">o</span>
+            <span class="metallic-letter">v</span>
+            <span class="metallic-letter">a</span>
+            <span class="metallic-letter mx-[2vw] md:mx-4">&nbsp;</span>
+            <span class="metallic-letter">A</span>
+            <span class="metallic-letter">I</span>
+        </h1>
+
+        <div id="bottomLine"
+            class="h-0.5 md:h-1 bg-gradient-to-r from-transparent via-white to-transparent w-0 mt-4 md:mt-6 rounded-full glow-line opacity-80">
+        </div>
+
+        <div class="flex gap-8 md:gap-6 mt-6 items-center justify-center mb-10">
+            <span class="social-icon text-xl md:text-2xl font-light tracking-[0.2em] font-mono cursor-pointer transition-colors duration-300 hover:text-white text-[#888]">
+                15:01:2026
+            </span>
+        </div>
+
+        <div class="w-full max-w-3xl aspect-video relative group rounded-xl overflow-hidden border border-white/10 shadow-[0_0_30px_rgba(255,255,255,0.05)] bg-black/40 backdrop-blur-md mt-4">
+            
+            <div class="absolute top-0 left-0 w-4 h-4 border-t-2 border-l-2 border-white/30 rounded-tl-lg z-20"></div>
+            <div class="absolute bottom-0 right-0 w-4 h-4 border-b-2 border-r-2 border-white/30 rounded-br-lg z-20"></div>
+            
+            <iframe 
+                class="w-full h-full opacity-90 group-hover:opacity-100 transition-opacity duration-500"
+                src="https://www.youtube.com/embed/l2OA3dBN59g" 
+                title="Vernova AI - User interface Look" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+            </iframe>
+        </div>
+
+    </div>
+
+    <script src="vernova.js"></script>
+</body>
+
+</html>

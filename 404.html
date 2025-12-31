@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vernova's Lost Bad Request</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="404.css">
+    <link rel="shortcut icon" href="logo.png" type="image/x-icon">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+</head>
+
+<body class="bg-black text-white h-screen w-screen flex flex-col items-center justify-center">
+
+    <canvas id="starCanvas" class="absolute top-0 left-0 w-full h-full z-0 opacity-60"></canvas>
+
+
+    <div class="absolute top-0 left-0 w-full h-full pointer-events-none z-10 overflow-hidden">
+        <div class="scanline"></div>
+    </div>
+
+
+    <div class="relative z-20 text-center flex flex-col items-center">
+
+        <div class="glitch-wrapper mb-4">
+            <h1 class="glitch-text" id="errorTitle">404</h1>
+        </div>
+
+        <p class="error-subtext text-sm md:text-base">
+            // ERR_CONNECTION_LOST<br>
+            // TRAJECTORY NOT FOUND
+        </p>
+
+
+        <button id="goBackBtn" class="magnetic-btn group">
+            <span class="relative z-10 flex items-center gap-2">
+                <i class='bx bx-left-arrow-alt text-xl transition-transform group-hover:-translate-x-1'></i>
+                Return to Orbit
+            </span>
+        </button>
+
+    </div>
+
+    <script src="404.js"></script>
+</body>
+
+</html>

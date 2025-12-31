@@ -1,0 +1,107 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: black;
+    font-family: sans-serif;
+}
+
+.metallic-letter {
+    color: #e0e0e0;
+    background: linear-gradient(180deg, #ffffff 10%, #7d7d7d 50%, #ffffff 90%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0px 4px 0px #4a4a4a) drop-shadow(0px 8px 5px rgba(0, 0, 0, 0.5));
+    font-weight: bold;
+    position: relative;
+    z-index: 20;
+    display: inline-block;
+    opacity: 0;
+    will-change: transform, opacity;
+    /* Initial state for GSAP to animate from */
+    transform: translateY(100px) rotateX(-90deg);
+    visibility: hidden;
+}
+
+.vernova-container {
+    letter-spacing: -2px;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.glow-line {
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+}
+
+.social-icon {
+    color: #aaa;
+    font-size: 2rem;
+    transition: color 0.3s ease, transform 0.3s ease;
+    opacity: 0;
+    cursor: pointer;
+    position: relative;
+    z-index: 50;
+    visibility: hidden;
+    transform: translateY(20px);
+}
+
+.social-icon:hover {
+    color: #fff;
+    transform: scale(1.2);
+    text-shadow: 0 0 15px rgba(255, 255, 255, 0.8);
+}
+
+.circle-ring {
+    fill: none;
+    stroke: #666;
+    stroke-width: 2;
+    opacity: 0.6;
+}
+
+#loader {
+    background: radial-gradient(circle at center, #1a1a1a 0%, #000000 100%);
+}
+
+.google-text {
+    background: linear-gradient(90deg, #4285F4, #DB4437, #F4B400, #0F9D58);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+    
+}
+
+.nvidia-text {
+    color: #76B900;
+    text-shadow: 0 0 10px rgba(118, 185, 0, 0.5);
+    font-weight: bold;
+}
+
+.gibberish-container {
+    font-family: 'Courier New', Courier, monospace;
+    color: #4a4a4a;
+    font-size: 1rem;
+    line-height: 1.4;
+    text-align: center;
+    opacity: 0;
+    text-shadow: 0 0 5px rgba(255, 255, 255, 0.2);
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    pointer-events: none;
+}
+
+@media (min-width: 768px) {
+    .gibberish-container {
+        font-size: 1.2rem;
+        top: 35%;
+    }
+
+    .google-text {
+   white-space: nowrap;
+    
+}
+}
